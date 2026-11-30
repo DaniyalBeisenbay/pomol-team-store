@@ -1,9 +1,5 @@
 # Помол
 
-
-[Открыть магазин](https://daniyalbeisenbay.github.io/pomol-team-store/) 
-
-
 - **Студент** — DaniyalBeisenbay.
 - **Ссылка на видео** - https://youtu.be/ltK4pkrJsCM
 
