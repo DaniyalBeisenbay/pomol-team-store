@@ -1,7 +1,7 @@
 # Помол
 
 
-[Открыть магазин](https://daniyalbeisenbay.github.io/pomol-team-store/) · [Доска GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1)
+[Открыть магазин](https://daniyalbeisenbay.github.io/pomol-team-store/) 
 
 
 - **Студент** — DaniyalBeisenbay.
