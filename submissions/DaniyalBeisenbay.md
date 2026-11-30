@@ -11,6 +11,7 @@
 4. **Репозиторий** — [DaniyalBeisenbay/pomol-team-store](https://github.com/DaniyalBeisenbay/pomol-team-store).
 5. **Доска задач** — [«Помол» в GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1).
 6. **Интервью в роли кандидата** — добавить ссылку после записи.
+7. **deadline** - 2026-12.01 . 
 
 ## Реализация
 
