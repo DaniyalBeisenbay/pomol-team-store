@@ -1,6 +1,7 @@
 # Помол
 
 - **Студент** — DaniyalBeisenbay.
+- **Ссылка на видео** - https://youtu.be/ltK4pkrJsCM
 
 1. **Задание** — RS School, «Командный проект и интервью».
 2. **Скриншот** — магазин с заполненной корзиной.
@@ -10,8 +11,7 @@
 3. **Деплой** — [магазин «Помол»](https://daniyalbeisenbay.github.io/pomol-team-store/).
 4. **Репозиторий** — [DaniyalBeisenbay/pomol-team-store](https://github.com/DaniyalBeisenbay/pomol-team-store).
 5. **Доска задач** — [«Помол» в GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1).
-6. **Интервью в роли кандидата** — добавить ссылку после записи.
-7. **deadline** - 2026-12.01 . 
+6. **deadline** - 2026-12.01 . 
 
 ## Реализация
 
