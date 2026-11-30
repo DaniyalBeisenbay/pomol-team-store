@@ -1,7 +1,10 @@
 # Помол
 
 1. **Задание** — RS School, «Командный проект и интервью».
-2. **Скриншот** — добавить снимок магазина с заполненной корзиной.
+2. **Скриншот** — магазин с заполненной корзиной.
+
+   ![Магазин «Помол», в корзине две пачки кофе на 8 800 тенге](https://raw.githubusercontent.com/DaniyalBeisenbay/pomol-team-store/refs/heads/codex/submission-daniyal/submissions/assets/pomol-preview.jpg)
+
 3. **Деплой** — [магазин «Помол»](https://daniyalbeisenbay.github.io/pomol-team-store/).
 4. **Репозиторий** — [DaniyalBeisenbay/pomol-team-store](https://github.com/DaniyalBeisenbay/pomol-team-store).
 5. **Доска задач** — [«Помол» в GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1).
@@ -21,7 +24,7 @@
 ## Чек-лист задания
 
 - [x] Раздел «О нас», каталог, корзина и расчёт суммы.
-- [x] Публичный деплой и доска задач.
+- [x] Публичный деплой и ссылка на доску задач.
 - [x] Отдельные функции корзины и unit-тесты.
 - [ ] Запись интервью с демонстрацией приложения и live coding.
 - [ ] Сведения о личном вкладе, формате работы и ревью.
