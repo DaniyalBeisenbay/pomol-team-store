@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Помол — учебный магазин кофе в зёрнах.">
+  <title>Помол — магазин кофе</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#about">помол<span>.</span></a>
+      <nav aria-label="Разделы магазина">
+        <a href="#about">О нас</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#cart" class="cart-link">Корзина <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="about" class="hero" aria-labelledby="about-title">
+      <div class="hero-copy">
+        <p class="eyebrow">О магазине</p>
+        <h1 id="about-title">Кофе для<br>твоего утра<span>.</span></h1>
+        <p>«Помол» — учебный магазин кофе в зёрнах. Выбери сорт, добавь его в корзину и посмотри итоговую стоимость.</p>
+        <a class="button button-light" href="#catalog">Смотреть каталог</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-circle"></div>
+        <div class="pack pack-hero"><div class="pack-label"><span>помол.</span><small>кофе в зёрнах</small></div></div>
+      </div>
+    </section>
+    <p class="participant"><strong>Участник проекта</strong> DaniyalBeisenbay. Код подготовлен с помощью Codex.</p>
+
+    <div class="shop">
+      <section id="catalog" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Каталог кофе</h2>
+        <div id="product-list" class="products"></div>
+      </section>
+      <section id="cart" class="basket" aria-labelledby="cart-title">
+        <h2 id="cart-title">Корзина</h2>
+        <p id="cart-empty">Добавь кофе из каталога.</p>
+        <ul id="cart-items" class="cart-items"></ul>
+        <div class="total"><span>Итого</span><strong id="cart-total">0 ₸</strong></div>
+        <p id="cart-status" class="visually-hidden" role="status"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><span class="brand">помол<span>.</span></span><span>Учебный проект RS School</span></footer>
+</body>
+</html>
