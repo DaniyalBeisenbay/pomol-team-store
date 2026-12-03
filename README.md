@@ -16,7 +16,7 @@
 ## Team members
 
 - **Student:** DaniyalBeisenbay
-- **Partner:** Указать GitHub-логин напарника
+
 
 ## Project description
 
