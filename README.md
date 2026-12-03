@@ -1,33 +1,42 @@
-# Помол
+# Team Project and Interview — Помол
 
-- **Студент** — DaniyalBeisenbay.
-- **Ссылка на видео** - https://youtu.be/ltK4pkrJsCM
+## Project preview
 
-1. **Задание** — RS School, «Командный проект и интервью».
-2. **Скриншот** — магазин с заполненной корзиной.
+![Pomol Store](https://raw.githubusercontent.com/DaniyalBeisenbay/pomol-team-store/refs/heads/codex/submission-daniyal/submissions/assets/pomol-preview.jpg)
 
-   ![Магазин «Помол», в корзине две пачки кофе на 8 800 тенге](https://raw.githubusercontent.com/DaniyalBeisenbay/pomol-team-store/refs/heads/codex/submission-daniyal/submissions/assets/pomol-preview.jpg)
+## Project links
 
-3. **Деплой** — [магазин «Помол»](https://daniyalbeisenbay.github.io/pomol-team-store/).
-4. **Репозиторий** — [DaniyalBeisenbay/pomol-team-store](https://github.com/DaniyalBeisenbay/pomol-team-store).
-5. **Доска задач** — [«Помол» в GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1).
-6. **deadline** - 2026-12.01 . 
+- **Task:** RS School — Командный проект и интервью.
+- **Deployment:** [Open application](https://daniyalbeisenbay.github.io/pomol-team-store/)
+- **Repository:** [GitHub](https://github.com/DaniyalBeisenbay/pomol-team-store)
+- **Task board:** [GitHub Projects](https://github.com/users/DaniyalBeisenbay/projects/1)
+- **Interview video:** [Watch on YouTube](https://youtu.be/ltK4pkrJsCM)
+- **Deadline:** 01.12.2026
 
-## Реализация
+## Team members
 
-Учебный магазин кофе с разделом «О нас», каталогом из трёх сортов и корзиной. В корзине можно добавить несколько пачек, изменить количество и удалить позицию. Количество и общая сумма в тенге пересчитываются после каждого действия. Сайт опубликован через GitHub Pages.
+- **Student:** DaniyalBeisenbay
+- **Partner:** Указать GitHub-логин напарника
 
-## Проверки
+## Project description
 
-- `npm test` — три пройденных теста корзины.
-- `npm run build` — успешная сборка.
-- В браузере проверены повторное добавление товара, изменение количества, удаление и итоговая сумма.
-- Деплой, репозиторий и ссылка на PR открываются без входа в GitHub.
+«Помол» — учебный интернет-магазин кофе с каталогом товаров, корзиной, изменением количества товаров и автоматическим расчётом итоговой стоимости.
 
-## Чек-лист задания
+## My contribution
 
-- [x] Раздел «О нас», каталог, корзина и расчёт суммы.
-- [x] Публичный деплой
+- `npm test` — три успешно пройденных теста корзины.
+- `npm run build` — успешная сборка проекта.
+- Проверка повторного добавления товара в корзину.
+- Проверка изменения количества и удаления товаров.
+- Проверка расчёта итоговой стоимости.
+- Проверка доступности ссылок на проект.
 
+## Testing
 
+- Unit tests for the shopping cart.
+- Application build.
+- Manual testing of the shopping cart.
 
+## Interview video
+
+[![Watch the interview](https://img.youtube.com/vi/ltK4pkrJsCM/0.jpg)](https://youtu.be/ltK4pkrJsCM)
